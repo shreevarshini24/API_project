@@ -1,0 +1,4 @@
+[build]
+  base = "student_api_react"
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
