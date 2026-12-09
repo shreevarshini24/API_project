@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:3000/api/students';
+const API_URL = 'https://api-project-server-2.onrender.com/api/students';
 
 // Get all students
 export const get_students = () => {
